@@ -34,7 +34,7 @@ Enforces **Feature-First Clean Architecture**, **Riverpod 3.x Stable**, **GoRout
 ### Option 1: Use with Gemini Skills / Custom Agents
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/https:/github.com/khannipu-bd/my-flutter-skills.git
+   git clone https://github.com/https:/github.com/khannipu-bd/flutter-skills.git
    ```
 2. Copy the skill directories into your IDE or agent skills location:
    - **Android Studio (Windows)**: `C:\Users\<username>\.android-studio\skills\`
